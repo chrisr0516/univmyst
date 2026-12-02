@@ -1,32 +1,410 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UnivMyst_tiktok</title>
-<style>
-  :root { --bg:#0b1024; --fg:#eef0ff; --muted:#a8b0d8; --acc:#a78bfa; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, Segoe UI, sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:40px 18px; }
-  h1 { margin:0 0 6px; } a { color:var(--acc); } .muted { color:var(--muted); }
-  .card { border:1px solid #2a3366; border-radius:14px; padding:18px; margin:18px 0; }
-</style>
+<title>UnivMyst — Create, review and publish short animated videos</title>
+<meta name="description" content="UnivMyst is a desktop studio app that helps a creator produce short animated videos about science, curiosities, mysteries and stories, review them, and publish them to their own TikTok and YouTube accounts through the official APIs.">
+<meta name="theme-color" content="#070b1d">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UnivMyst — short animated videos studio">
+<meta property="og:description" content="Create, review and publish short animated videos to your own TikTok and YouTube accounts.">
+<meta property="og:image" content="https://chrisr0516.github.io/univmyst/img/og-image.png">
+<meta property="og:url" content="https://chrisr0516.github.io/univmyst/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
 </head>
-<body><main>
-  <h1>UnivMyst_tiktok</h1>
-  <p class="muted">Short animated videos about curiosities, science, mysteries and stories.</p>
-  <div class="card">
-    <p><b>What it is.</b> UnivMyst_tiktok is a desktop application used by the creator of the TikTok account
-    <a href="https://www.tiktok.com/@univmyst">@univmyst</a> and the YouTube channel <a href="https://www.youtube.com/@UnivMyst">@UnivMyst</a>
-    to produce short animated videos and publish them to the creator's own accounts. On TikTok, before anything is posted the creator reviews
-    the video, edits the caption, and chooses the privacy and interaction settings. On YouTube, only videos approved in the app are uploaded to
-    the creator's own channel, and the app reads that channel's own statistics. Nothing is posted without the creator's approval.
-    This app uses YouTube API Services (<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>,
-    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>).</p>
-    <p><b>Qué es.</b> UnivMyst_tiktok es una aplicación de escritorio con la que el creador de la cuenta de TikTok @univmyst produce videos
-    cortos animados y los publica en su propia cuenta. Antes de publicar, el creador revisa el video, edita el texto y elige la privacidad
-    y los permisos. Nada se publica sin su confirmación expresa.</p>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo-256.png" alt="UnivMyst logo" width="38" height="38">UnivMyst</a>
+    <nav class="menu">
+      <a href="#features"><span class="en">Features</span><span class="es">Funciones</span></a>
+      <a href="#how"><span class="en">How it works</span><span class="es">Cómo funciona</span></a>
+      <a href="#tiktok">TikTok</a>
+      <a href="#youtube">YouTube</a>
+      <a href="#gallery"><span class="en">Gallery</span><span class="es">Galería</span></a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact"><span class="en">Contact</span><span class="es">Contacto</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en" class="on">EN</button>
+      <button type="button" data-set="es">ES</button>
+    </div>
   </div>
-  <p><a href="terms.html">Terms of Service / Términos de servicio</a> · <a href="privacy.html">Privacy Policy / Política de privacidad</a></p>
-</main></body>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="pill"><b>●</b> <span class="en">Desktop studio for short-form creators</span><span class="es">Estudio de escritorio para creadores de videos cortos</span></span>
+      <h1 class="en">Create, review and publish <span class="grad">short animated videos</span> — from one place.</h1>
+      <h1 class="es">Crea, revisa y publica <span class="grad">videos animados cortos</span> desde un solo lugar.</h1>
+      <p class="lead en">UnivMyst is the desktop app behind the TikTok account <a href="https://www.tiktok.com/@univmyst">@univmyst</a> and the YouTube channel <a href="https://www.youtube.com/@UnivMyst">@UnivMyst</a>. It turns an idea about science, curiosities, mysteries or history into a finished vertical video, lets the creator review every detail, and publishes it to the creator's own accounts through the official TikTok and YouTube APIs.</p>
+      <p class="lead es">UnivMyst es la app de escritorio detrás de la cuenta de TikTok <a href="https://www.tiktok.com/@univmyst">@univmyst</a> y del canal de YouTube <a href="https://www.youtube.com/@UnivMyst">@UnivMyst</a>. Convierte una idea sobre ciencia, curiosidades, misterios o historia en un video vertical terminado, deja que el creador revise cada detalle y lo publica en sus propias cuentas con las API oficiales de TikTok y YouTube.</p>
+      <div class="btns">
+        <a class="btn main" href="#how"><span class="en">See how it works</span><span class="es">Ver cómo funciona</span></a>
+        <a class="btn ghost" href="https://www.tiktok.com/@univmyst"><span class="en">Watch on TikTok</span><span class="es">Ver en TikTok</span></a>
+        <a class="btn ghost" href="https://www.youtube.com/@UnivMyst"><span class="en">Watch on YouTube</span><span class="es">Ver en YouTube</span></a>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>9:16</b><span class="en">1080×1920 vertical</span><span class="es">vertical 1080×1920</span></div>
+        <div class="fact"><b>60–75 s</b><span class="en">per short video</span><span class="es">por video corto</span></div>
+        <div class="fact"><b>2</b><span class="en">platforms: TikTok + YouTube</span><span class="es">plataformas: TikTok + YouTube</span></div>
+        <div class="fact"><b>100%</b><span class="en">approved by the creator</span><span class="es">aprobado por el creador</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="phone" aria-hidden="true">
+        <div class="notch"></div>
+        <div class="screen">
+          <img src="img/gallery/20261123-053527.jpg" alt="">
+          <div class="side"><img src="img/icon-192.png" alt=""><i></i><i></i><i></i></div>
+          <div class="cap"><b>@univmyst</b><span class="en">What if you had X-ray vision? #science #curiosities</span><span class="es">¿Y si tuvieras visión de rayos X? #ciencia #curiosidades</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="block" id="about">
+  <div class="wrap">
+    <div class="eyebrow"><span class="en">About the app</span><span class="es">Sobre la app</span></div>
+    <h2 class="title"><span class="en">A complete studio for one creator</span><span class="es">Un estudio completo para un creador</span></h2>
+    <p class="intro en">UnivMyst runs on the creator's own Windows computer. It is not a public service and it does not manage other people's accounts: it is used by the owner of @univmyst to plan, produce, check and publish original animated shorts. Every video is made with the app's own illustrations, characters, scenes and sound, and nothing is published until the creator has watched it and approved it.</p>
+    <p class="intro es">UnivMyst funciona en el propio ordenador Windows del creador. No es un servicio público y no gestiona cuentas de otras personas: la usa el dueño de @univmyst para planear, producir, revisar y publicar cortos animados originales. Cada video se hace con ilustraciones, personajes, escenarios y sonido propios de la app, y no se publica nada hasta que el creador lo ve y lo aprueba.</p>
+    <div class="grid g3">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3 class="en">Runs locally</h3><h3 class="es">Funciona en local</h3>
+        <p class="en">Desktop application. Videos, settings and connection tokens stay on the creator's computer.</p>
+        <p class="es">Aplicación de escritorio. Videos, ajustes y tokens de conexión se quedan en el ordenador del creador.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3 class="en">Creator in control</h3><h3 class="es">El creador decide</h3>
+        <p class="en">Preview, caption, privacy and interaction settings are chosen by the creator before each post.</p>
+        <p class="es">Vista previa, texto, privacidad y permisos los elige el creador antes de cada publicación.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+        <h3 class="en">Official APIs only</h3><h3 class="es">Solo API oficiales</h3>
+        <p class="en">Publishing uses TikTok Login Kit + Content Posting API and the YouTube Data API. No scraping, no shared passwords.</p>
+        <p class="es">Publica con TikTok Login Kit + Content Posting API y la YouTube Data API. Sin scraping ni contraseñas compartidas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="block alt" id="features">
+  <div class="wrap">
+    <div class="eyebrow"><span class="en">Features</span><span class="es">Funciones</span></div>
+    <h2 class="title"><span class="en">Everything from idea to published video</span><span class="es">Todo, de la idea al video publicado</span></h2>
+    <p class="intro en">The app is organised in modules that the creator opens from the Control Center. Each one does one job and hands its result to the next.</p>
+    <p class="intro es">La app está organizada en módulos que el creador abre desde el Centro de Control. Cada uno hace un trabajo y le pasa el resultado al siguiente.</p>
+    <div class="grid g4">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></div>
+        <h3 class="en">Topic finder</h3><h3 class="es">Buscador de temas</h3>
+        <p class="en">Suggests topics in each category and checks that they are new and interesting.</p>
+        <p class="es">Propone temas por categoría y comprueba que sean nuevos e interesantes.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></div>
+        <h3 class="en">Script studio</h3><h3 class="es">Estudio de guion</h3>
+        <p class="en">Writes the script with a strong first second, a chain of questions and a clear ending.</p>
+        <p class="es">Escribe el guion con un primer segundo fuerte, una cadena de preguntas y un final claro.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div>
+        <h3 class="en">Characters &amp; scenes</h3><h3 class="es">Personajes y escenarios</h3>
+        <p class="en">A library of original flat 2D characters, places and objects drawn for the channel.</p>
+        <p class="es">Una biblioteca de personajes, lugares y objetos 2D planos originales, dibujados para el canal.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div>
+        <h3 class="en">Animation engine</h3><h3 class="es">Motor de animación</h3>
+        <p class="en">Animates every scene: camera moves, character gestures, captions and on-screen labels.</p>
+        <p class="es">Anima cada escena: movimientos de cámara, gestos, subtítulos y rótulos en pantalla.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></div>
+        <h3 class="en">Voice &amp; sound</h3><h3 class="es">Voz y sonido</h3>
+        <p class="en">Narration, sound effects and music levelled to streaming loudness standards.</p>
+        <p class="es">Narración, efectos y música nivelados al volumen estándar de las plataformas.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15l2 2 3-4"/></svg></div>
+        <h3 class="en">Quality check</h3><h3 class="es">Control de calidad</h3>
+        <p class="en">Checks length, audio sync, black frames, readability of text and the file format before review.</p>
+        <p class="es">Revisa duración, sincronía del audio, fotogramas negros, legibilidad del texto y formato antes de la revisión.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div>
+        <h3 class="en">One-place publishing</h3><h3 class="es">Publicación en un sitio</h3>
+        <p class="en">Sends the approved video to TikTok and YouTube with the creator's chosen settings.</p>
+        <p class="es">Envía el video aprobado a TikTok y YouTube con los ajustes que eligió el creador.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+        <h3 class="en">Performance insights</h3><h3 class="es">Resultados</h3>
+        <p class="en">Shows views and retention of the creator's own videos to learn which topics work.</p>
+        <p class="es">Muestra vistas y retención de los propios videos del creador para saber qué temas funcionan.</p></div>
+    </div>
+    <div class="grid g4" style="margin-top:18px">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></div>
+        <h3 class="en">Library by category</h3><h3 class="es">Biblioteca por categorías</h3>
+        <p class="en">Every finished video is stored and sorted by category, date and status.</p>
+        <p class="es">Cada video terminado se guarda y se ordena por categoría, fecha y estado.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+        <h3 class="en">Planner</h3><h3 class="es">Calendario</h3>
+        <p class="en">Plans what to post and when, so the channel keeps a steady rhythm.</p>
+        <p class="es">Planifica qué publicar y cuándo, para que el canal mantenga un ritmo constante.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
+        <h3 class="en">Titles &amp; captions</h3><h3 class="es">Títulos y descripciones</h3>
+        <p class="en">Drafts a caption and hashtags that the creator can edit before posting.</p>
+        <p class="es">Propone texto y hashtags que el creador puede editar antes de publicar.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h3 class="en">Secure connections</h3><h3 class="es">Conexiones seguras</h3>
+        <p class="en">OAuth sign-in on the platforms' own pages; tokens stored locally and removable in one click.</p>
+        <p class="es">Inicio de sesión OAuth en las páginas oficiales; tokens guardados en local y borrables con un clic.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="block" id="how">
+  <div class="wrap">
+    <div class="eyebrow"><span class="en">How it works</span><span class="es">Cómo funciona</span></div>
+    <h2 class="title"><span class="en">Six steps, one approval</span><span class="es">Seis pasos, una aprobación</span></h2>
+    <p class="intro en">The creator stays in the loop at every step. The video only reaches TikTok or YouTube after the creator presses “Post”.</p>
+    <p class="intro es">El creador participa en cada paso. El video solo llega a TikTok o YouTube cuando el creador pulsa «Publicar».</p>
+    <div class="steps">
+      <div class="step"><h3 class="en">Connect accounts</h3><h3 class="es">Conectar cuentas</h3>
+        <p class="en">In “Social networks” the creator signs in with TikTok and Google on their official pages and grants the permissions.</p>
+        <p class="es">En «Redes sociales» el creador inicia sesión con TikTok y Google en sus páginas oficiales y da los permisos.</p></div>
+      <div class="step"><h3 class="en">Pick a topic</h3><h3 class="es">Elegir tema</h3>
+        <p class="en">The creator chooses a category and a topic, or accepts one of the suggestions.</p>
+        <p class="es">El creador elige una categoría y un tema, o acepta una de las sugerencias.</p></div>
+      <div class="step"><h3 class="en">Produce</h3><h3 class="es">Producir</h3>
+        <p class="en">The app writes the script, builds the scenes, adds voice and sound and renders a 1080×1920 MP4.</p>
+        <p class="es">La app escribe el guion, monta las escenas, añade voz y sonido y genera un MP4 de 1080×1920.</p></div>
+      <div class="step"><h3 class="en">Review</h3><h3 class="es">Revisar</h3>
+        <p class="en">The creator watches the full video, edits the caption and chooses privacy, comments, Duet and Stitch.</p>
+        <p class="es">El creador ve el video completo, edita el texto y elige privacidad, comentarios, Dúo y Pegar.</p></div>
+      <div class="step"><h3 class="en">Publish</h3><h3 class="es">Publicar</h3>
+        <p class="en">After the creator confirms, the app uploads the video to the creator's own TikTok and/or YouTube account.</p>
+        <p class="es">Cuando el creador confirma, la app sube el video a su propia cuenta de TikTok y/o YouTube.</p></div>
+      <div class="step"><h3 class="en">Learn</h3><h3 class="es">Aprender</h3>
+        <p class="en">The statistics of the creator's own videos show what to improve in the next one.</p>
+        <p class="es">Las estadísticas de los propios videos muestran qué mejorar en el siguiente.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIKTOK -->
+<section class="block alt" id="tiktok">
+  <div class="wrap">
+    <div class="eyebrow">TikTok</div>
+    <h2 class="title"><span class="en">How UnivMyst works with TikTok</span><span class="es">Cómo trabaja UnivMyst con TikTok</span></h2>
+    <p class="intro en">UnivMyst (registered on TikTok for Developers as <b>UnivMyst_tiktok</b>) uses <b>Login Kit</b> and the <b>Display API</b> to connect the creator's TikTok account and the <b>Content Posting API</b> to post the creator's own videos. Before posting, the app shows a posting screen that follows TikTok's content sharing guidelines.</p>
+    <p class="intro es">UnivMyst (registrada en TikTok for Developers como <b>UnivMyst_tiktok</b>) usa <b>Login Kit</b> y la <b>Display API</b> para conectar la cuenta de TikTok del creador y la <b>Content Posting API</b> para publicar sus propios videos. Antes de publicar, la app muestra una pantalla que sigue las pautas de TikTok para compartir contenido.</p>
+    <div class="split">
+      <div class="mock" aria-label="Posting screen preview">
+        <div class="bar"><i></i><i></i><i></i><span class="en">UnivMyst · Post to TikTok</span><span class="es">UnivMyst · Publicar en TikTok</span></div>
+        <div class="body">
+          <div class="thumb"><img src="img/gallery/20261129-031814.jpg" alt="Video preview"></div>
+          <div>
+            <div class="who"><img src="img/icon-192.png" alt=""><span><span class="en">Posting as</span><span class="es">Publicando como</span> <b>@univmyst</b></span></div>
+            <div class="field"><label class="en">Caption (editable)</label><label class="es">Texto (editable)</label>
+              <div class="in"><span class="en">Every night your body gets paralyzed… #science</span><span class="es">Cada noche tu cuerpo queda paralizado… #ciencia</span></div></div>
+            <div class="field"><label class="en">Who can view this video</label><label class="es">Quién puede ver este video</label>
+              <div class="in"><span class="en">Select an option ▾</span><span class="es">Elige una opción ▾</span></div></div>
+            <div class="row"><span class="en">Allow comments</span><span class="es">Permitir comentarios</span><span class="tog"></span></div>
+            <div class="row"><span class="en">Allow Duet</span><span class="es">Permitir Dúo</span><span class="tog"></span></div>
+            <div class="row"><span class="en">Allow Stitch</span><span class="es">Permitir Pegar</span><span class="tog"></span></div>
+            <div class="row"><span class="en">Disclose video content</span><span class="es">Divulgar contenido comercial</span><span class="tog"></span></div>
+            <p class="note en">By posting, you agree to TikTok's Music Usage Confirmation.</p>
+            <p class="note es">Al publicar, aceptas la Confirmación de uso de música de TikTok.</p>
+            <span class="post"><span class="en">Post</span><span class="es">Publicar</span></span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <ul class="check en">
+          <li><b>Creator info first.</b> The app reads the creator's nickname, avatar and allowed privacy options before showing the screen.</li>
+          <li><b>Full preview.</b> The creator can watch the whole video before posting.</li>
+          <li><b>Editable caption.</b> The suggested title and hashtags can be changed freely.</li>
+          <li><b>No default privacy.</b> The creator must pick who can view the video from the options TikTok returns.</li>
+          <li><b>Interactions off until chosen.</b> Comments, Duet and Stitch are selected by the creator; options disabled in the account are greyed out.</li>
+          <li><b>Commercial content disclosure.</b> “Your brand” / “Branded content” switches with the matching TikTok policy text.</li>
+          <li><b>Explicit consent.</b> Nothing is uploaded until the creator presses “Post”; the app then shows the post status.</li>
+          <li><b>No watermarks or promotional overlays</b> are added to the creator's content.</li>
+        </ul>
+        <ul class="check es">
+          <li><b>Primero la info del creador.</b> La app lee el apodo, la foto y las opciones de privacidad permitidas antes de mostrar la pantalla.</li>
+          <li><b>Vista previa completa.</b> El creador puede ver el video entero antes de publicar.</li>
+          <li><b>Texto editable.</b> El título y los hashtags sugeridos se pueden cambiar libremente.</li>
+          <li><b>Sin privacidad por defecto.</b> El creador elige quién puede verlo entre las opciones que devuelve TikTok.</li>
+          <li><b>Interacciones apagadas hasta elegir.</b> Comentarios, Dúo y Pegar los elige el creador; las opciones desactivadas en la cuenta salen en gris.</li>
+          <li><b>Divulgación de contenido comercial.</b> Interruptores «Tu marca» / «Contenido de marca» con el texto de política de TikTok.</li>
+          <li><b>Consentimiento expreso.</b> No se sube nada hasta que el creador pulsa «Publicar»; luego la app muestra el estado.</li>
+          <li><b>Sin marcas de agua ni añadidos promocionales</b> sobre el contenido del creador.</li>
+        </ul>
+      </div>
+    </div>
+
+    <table class="scopes">
+      <thead><tr><th><span class="en">TikTok scope</span><span class="es">Permiso de TikTok</span></th><th><span class="en">What the app uses it for</span><span class="es">Para qué lo usa la app</span></th></tr></thead>
+      <tbody>
+        <tr><td><code>user.info.basic</code></td><td><span class="en">Show the connected account (nickname and avatar) on the posting screen.</span><span class="es">Mostrar la cuenta conectada (apodo y foto) en la pantalla de publicación.</span></td></tr>
+        <tr><td><code>user.info.profile</code></td><td><span class="en">Show the connected username and a link to the creator's profile.</span><span class="es">Mostrar el nombre de usuario conectado y un enlace al perfil del creador.</span></td></tr>
+        <tr><td><code>user.info.stats</code></td><td><span class="en">Show the creator's follower, likes and video counts in the app's results page.</span><span class="es">Mostrar seguidores, me gusta y número de videos del creador en la página de resultados.</span></td></tr>
+        <tr><td><code>video.upload</code></td><td><span class="en">Send an approved video to the creator's TikTok inbox as a draft, to finish in the TikTok app.</span><span class="es">Enviar un video aprobado a la bandeja de TikTok del creador como borrador, para terminarlo en la app de TikTok.</span></td></tr>
+        <tr><td><code>video.publish</code></td><td><span class="en">Post an approved video directly to the creator's profile with the settings chosen on the posting screen.</span><span class="es">Publicar un video aprobado directamente en el perfil del creador con los ajustes elegidos en la pantalla.</span></td></tr>
+        <tr><td><code>video.list</code></td><td><span class="en">List the creator's own recent videos and their public counts, to show results inside the app.</span><span class="es">Listar los videos recientes del propio creador y sus contadores públicos, para mostrar resultados en la app.</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- YOUTUBE -->
+<section class="block" id="youtube">
+  <div class="wrap">
+    <div class="eyebrow">YouTube</div>
+    <h2 class="title"><span class="en">How UnivMyst works with YouTube</span><span class="es">Cómo trabaja UnivMyst con YouTube</span></h2>
+    <p class="intro en">UnivMyst uses <b>YouTube API Services</b>. Only videos approved in the app are uploaded, and only to the creator's own channel. By using the app with YouTube you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; data is handled under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and our <a href="privacy.html">Privacy Policy</a>.</p>
+    <p class="intro es">UnivMyst usa los <b>Servicios de API de YouTube</b>. Solo se suben videos aprobados en la app y solo al propio canal del creador. Al usar la app con YouTube aceptas los <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a>; los datos se tratan según la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a> y nuestra <a href="privacy.html">Política de privacidad</a>.</p>
+    <table class="scopes">
+      <thead><tr><th><span class="en">Google scope</span><span class="es">Permiso de Google</span></th><th><span class="en">What the app uses it for</span><span class="es">Para qué lo usa la app</span></th></tr></thead>
+      <tbody>
+        <tr><td><code>youtube.upload</code></td><td><span class="en">Upload the approved video with its approved title and description.</span><span class="es">Subir el video aprobado con su título y descripción aprobados.</span></td></tr>
+        <tr><td><code>youtube.readonly</code></td><td><span class="en">Read the creator's own channel and video list.</span><span class="es">Leer el propio canal y la lista de videos del creador.</span></td></tr>
+        <tr><td><code>yt-analytics.readonly</code></td><td><span class="en">Read views and retention of the creator's own videos to show results in the app.</span><span class="es">Leer vistas y retención de los propios videos para mostrar resultados en la app.</span></td></tr>
+      </tbody>
+    </table>
+    <p class="muted small en">Access can be revoked at any time at <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a> or in the app (Social networks → Remove).</p>
+    <p class="muted small es">Puedes retirar el acceso cuando quieras en <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a> o en la app (Redes sociales → Quitar).</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="block alt" id="gallery">
+  <div class="wrap">
+    <div class="eyebrow"><span class="en">Made with UnivMyst</span><span class="es">Hecho con UnivMyst</span></div>
+    <h2 class="title"><span class="en">Recent videos</span><span class="es">Videos recientes</span></h2>
+    <p class="intro en">Frames from videos produced with the app and published on @univmyst. The videos are in Spanish; English translations are shown below each title.</p>
+    <p class="intro es">Fotogramas de videos hechos con la app y publicados en @univmyst.</p>
+    <div class="gallery">
+      <figure><img loading="lazy" src="img/gallery/20261120-101925.jpg" alt="76 días solo en una balsa"><figcaption>76 días solo en una balsa<small class="en">76 days alone on a raft · Survival</small><small class="es">Supervivencia</small></figcaption></figure>
+      <figure><img loading="lazy" src="img/gallery/20261121-093357.jpg" alt="¿Y si pudieras leer la mente?"><figcaption>¿Y si pudieras leer la mente?<small class="en">What if you could read minds? · What if…</small><small class="es">¿Y si…?</small></figcaption></figure>
+      <figure><img loading="lazy" src="img/gallery/20261121-193110.jpg" alt="La muñeca que mira a la ventana"><figcaption>La muñeca que mira a la ventana<small class="en">The doll that looks out the window · Mysteries</small><small class="es">Misterios</small></figcaption></figure>
+      <figure><img loading="lazy" src="img/gallery/20261122-162912.jpg" alt="Desenterró un monstruo marino"><figcaption>Desenterró un monstruo marino<small class="en">She dug up a sea monster · History of science</small><small class="es">Historia de la ciencia</small></figcaption></figure>
+      <figure><img loading="lazy" src="img/gallery/20261123-053527.jpg" alt="¿Y si tuvieras visión de rayos X?"><figcaption>¿Y si tuvieras visión de rayos X?<small class="en">What if you had X-ray vision? · Real superpowers</small><small class="es">Superpoderes de verdad</small></figcaption></figure>
+      <figure><img loading="lazy" src="img/gallery/20261124-063535.jpg" alt="¿Tomar el sol con un índice UV de 43?"><figcaption>¿Tomar el sol con un índice UV de 43?<small class="en">Sunbathing at a UV index of 43? · Science</small><small class="es">Ciencia</small></figcaption></figure>
+      <figure><img loading="lazy" src="img/gallery/20261129-031814.jpg" alt="Cada noche tu cuerpo queda paralizado"><figcaption>Cada noche tu cuerpo queda paralizado<small class="en">Every night your body is paralyzed · Human body</small><small class="es">Cuerpo humano</small></figcaption></figure>
+      <figure><img loading="lazy" src="img/gallery/20261129-044814.jpg" alt="Cayó a un pozo y cobró 24 años después"><figcaption>Cayó a un pozo y cobró 24 años después<small class="en">He fell into a well and got paid 24 years later · Stories</small><small class="es">Historias</small></figcaption></figure>
+    </div>
+    <div class="tags">
+      <span class="en">🔬 Science</span><span class="es">🔬 Ciencia</span>
+      <span class="en">💡 Curiosities</span><span class="es">💡 Curiosidades</span>
+      <span class="en">🕯️ Mysteries</span><span class="es">🕯️ Misterios</span>
+      <span class="en">📜 History</span><span class="es">📜 Historia</span>
+      <span class="en">🧠 Human body</span><span class="es">🧠 Cuerpo humano</span>
+      <span class="en">🌊 Survival</span><span class="es">🌊 Supervivencia</span>
+      <span class="en">❓ What if…?</span><span class="es">❓ ¿Y si…?</span>
+      <span class="en">📖 True stories</span><span class="es">📖 Historias reales</span>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVACY HIGHLIGHTS -->
+<section class="block" id="privacy">
+  <div class="wrap">
+    <div class="eyebrow"><span class="en">Privacy &amp; safety</span><span class="es">Privacidad y seguridad</span></div>
+    <h2 class="title"><span class="en">Your data stays with you</span><span class="es">Tus datos se quedan contigo</span></h2>
+    <div class="grid g4">
+      <div class="card"><h3 class="en">No servers</h3><h3 class="es">Sin servidores</h3>
+        <p class="en">The app has no backend. Data is stored only on the creator's computer.</p>
+        <p class="es">La app no tiene servidor. Los datos solo se guardan en el ordenador del creador.</p></div>
+      <div class="card"><h3 class="en">No selling, no ads</h3><h3 class="es">Sin ventas ni anuncios</h3>
+        <p class="en">Account data is never sold, shared with third parties or used for advertising.</p>
+        <p class="es">Los datos de la cuenta nunca se venden, se comparten ni se usan para publicidad.</p></div>
+      <div class="card"><h3 class="en">Disconnect anytime</h3><h3 class="es">Desconecta cuando quieras</h3>
+        <p class="en">“Remove” in the app deletes the tokens and revokes access. You can also revoke it in TikTok or Google settings.</p>
+        <p class="es">«Quitar» en la app borra los tokens y revoca el acceso. También puedes hacerlo en los ajustes de TikTok o Google.</p></div>
+      <div class="card"><h3 class="en">30-day refresh</h3><h3 class="es">Renovación cada 30 días</h3>
+        <p class="en">Stored statistics are refreshed or deleted at least every 30 days.</p>
+        <p class="es">Las estadísticas guardadas se renuevan o se borran al menos cada 30 días.</p></div>
+    </div>
+    <p class="muted" style="margin-top:22px"><span class="en">Read the full</span><span class="es">Lee la</span> <a href="privacy.html"><span class="en">Privacy Policy</span><span class="es">Política de privacidad</span></a> <span class="en">and</span><span class="es">y los</span> <a href="terms.html"><span class="en">Terms of Service</span><span class="es">Términos de servicio</span></a>.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="block alt" id="faq">
+  <div class="wrap">
+    <div class="eyebrow">FAQ</div>
+    <h2 class="title"><span class="en">Frequently asked questions</span><span class="es">Preguntas frecuentes</span></h2>
+    <div class="en">
+      <details><summary>Who uses UnivMyst?</summary><p>UnivMyst is used by the creator of the TikTok account @univmyst and the YouTube channel @UnivMyst to manage their own content. It does not post to anyone else's account.</p></details>
+      <details><summary>Does the app post without my approval?</summary><p>No. Every video is previewed and approved by the creator, who also chooses the caption, privacy and interaction settings. Nothing is uploaded until the creator presses “Post”.</p></details>
+      <details><summary>Where are the videos and tokens stored?</summary><p>On the creator's own computer. The app has no server and does not use cookies or trackers.</p></details>
+      <details><summary>Is the content original?</summary><p>Yes. The videos are built from the app's own illustrations, characters, scenes, narration and sound. Content follows the TikTok Community Guidelines and YouTube's policies.</p></details>
+      <details><summary>How do I disconnect my account?</summary><p>In the app open “Social networks” and press “Remove”. You can also remove UnivMyst from your TikTok settings (Security → Manage app permissions) or at security.google.com for YouTube.</p></details>
+      <details><summary>Does UnivMyst cost anything?</summary><p>No. It is a personal tool of the creator and is not sold.</p></details>
+    </div>
+    <div class="es">
+      <details><summary>¿Quién usa UnivMyst?</summary><p>La usa el creador de la cuenta de TikTok @univmyst y del canal de YouTube @UnivMyst para gestionar su propio contenido. No publica en cuentas de otras personas.</p></details>
+      <details><summary>¿La app publica sin mi aprobación?</summary><p>No. Cada video lo ve y lo aprueba el creador, que también elige el texto, la privacidad y los permisos. No se sube nada hasta que pulsa «Publicar».</p></details>
+      <details><summary>¿Dónde se guardan los videos y los tokens?</summary><p>En el propio ordenador del creador. La app no tiene servidor ni usa cookies o rastreadores.</p></details>
+      <details><summary>¿El contenido es original?</summary><p>Sí. Los videos se hacen con ilustraciones, personajes, escenarios, narración y sonido propios de la app, y siguen las Normas de la Comunidad de TikTok y las políticas de YouTube.</p></details>
+      <details><summary>¿Cómo desconecto mi cuenta?</summary><p>En la app abre «Redes sociales» y pulsa «Quitar». También puedes quitar UnivMyst en los ajustes de TikTok (Seguridad → Permisos de apps) o en security.google.com para YouTube.</p></details>
+      <details><summary>¿UnivMyst cuesta algo?</summary><p>No. Es una herramienta personal del creador y no se vende.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="block" id="contact">
+  <div class="wrap">
+    <div class="eyebrow"><span class="en">Contact</span><span class="es">Contacto</span></div>
+    <h2 class="title"><span class="en">Get in touch</span><span class="es">Escríbenos</span></h2>
+    <div class="contact">
+      <div class="card">
+        <h3 class="en">Questions, data requests or support</h3><h3 class="es">Dudas, solicitudes de datos o soporte</h3>
+        <p class="en">Write to <a href="mailto:c2430100@gmail.com">c2430100@gmail.com</a>.  For data deletion requests, write “Delete my data” in the subject.</p>
+        <p class="es">Escribe a <a href="mailto:c2430100@gmail.com">c2430100@gmail.com</a>.  Para borrar tus datos, pon «Borrar mis datos» en el asunto.</p>
+      </div>
+      <div class="card">
+        <h3 class="en">Follow UnivMyst</h3><h3 class="es">Sigue a UnivMyst</h3>
+        <p><a href="https://www.tiktok.com/@univmyst">TikTok · @univmyst</a><br><a href="https://www.youtube.com/@UnivMyst">YouTube · @UnivMyst</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="#top"><img src="img/logo-256.png" alt="UnivMyst logo" width="38" height="38">UnivMyst</a>
+        <p class="muted small en" style="margin-top:12px">Desktop studio to create, review and publish short animated videos.</p>
+        <p class="muted small es" style="margin-top:12px">Estudio de escritorio para crear, revisar y publicar videos animados cortos.</p>
+      </div>
+      <div><h4><span class="en">Product</span><span class="es">Producto</span></h4><ul>
+        <li><a href="#features"><span class="en">Features</span><span class="es">Funciones</span></a></li>
+        <li><a href="#how"><span class="en">How it works</span><span class="es">Cómo funciona</span></a></li>
+        <li><a href="#gallery"><span class="en">Gallery</span><span class="es">Galería</span></a></li>
+        <li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h4><span class="en">Integrations</span><span class="es">Integraciones</span></h4><ul>
+        <li><a href="#tiktok">TikTok</a></li>
+        <li><a href="#youtube">YouTube</a></li></ul></div>
+      <div><h4>Legal</h4><ul>
+        <li><a href="terms.html"><span class="en">Terms of Service</span><span class="es">Términos de servicio</span></a></li>
+        <li><a href="privacy.html"><span class="en">Privacy Policy</span><span class="es">Política de privacidad</span></a></li>
+        <li><a href="mailto:c2430100@gmail.com"><span class="en">Contact</span><span class="es">Contacto</span></a></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© 2026 UnivMyst</span>
+      <span class="en">TikTok and YouTube are trademarks of their respective owners. UnivMyst is an independent app and is not affiliated with or endorsed by TikTok or Google.</span>
+      <span class="es">TikTok y YouTube son marcas de sus respectivos dueños. UnivMyst es una app independiente, sin relación ni respaldo de TikTok o Google.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="lang.js"></script>
+</body>
 </html>
